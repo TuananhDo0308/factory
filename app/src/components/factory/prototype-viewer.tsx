@@ -988,7 +988,7 @@ export function ProjectPrototypesWorkspace({
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-2 text-xs text-muted-foreground">
           <span>
-            Clickable HTML prototypes produced during <code className="font-mono">/new-ba</code>{" "}
+            Clickable HTML prototypes produced during <code className="font-mono">/spec</code>{" "}
             or imported by your team. Approved prototypes guide every{" "}
             <code className="font-mono">/factory</code> UI build &amp; QC run.
           </span>
@@ -1015,7 +1015,7 @@ export function ProjectPrototypesWorkspace({
             </EmptyMedia>
             <EmptyTitle>No interactive prototypes yet</EmptyTitle>
             <EmptyDescription>
-              Start a <code className="font-mono">/new-ba</code> session to design clickable
+              Start a <code className="font-mono">/spec</code> session to design clickable
               multi-state HTML prototypes (first screen, per-ticket states, and whole-flow demos)
               before Factory writes any code — or import your own HTML prototype.
             </EmptyDescription>

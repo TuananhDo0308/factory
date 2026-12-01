@@ -156,7 +156,7 @@ function RunEpicDialog({
         <DialogHeader>
           <DialogTitle>Run epic #{epic?.number}</DialogTitle>
           <DialogDescription>
-            new-factory builds every ready ticket of this epic in its own worktree and merges each
+            Nexora builds every ready ticket of this epic in its own worktree and merges each
             one into <code className="font-mono">staging</code> as soon as it passes. It never
             touches <code className="font-mono">main</code>. A run that stopped goes on from its
             state.
@@ -468,7 +468,7 @@ export function KanbanBoard({
             </EmptyMedia>
             <EmptyTitle>No epics yet</EmptyTitle>
             <EmptyDescription>
-              Start a BA session with <code className="font-mono">/new-ba</code>: it turns a request
+              Start a spec session with <code className="font-mono">/spec</code>: it turns a request
               into an epic of ready tickets on GitHub. The epic shows up here, and{" "}
               <strong>Run epic</strong> builds it into <code className="font-mono">staging</code>.
             </EmptyDescription>

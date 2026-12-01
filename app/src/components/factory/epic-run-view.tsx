@@ -461,7 +461,7 @@ export function EpicRunView({
               <ChevronRightIcon className="size-4 text-muted-foreground transition-transform group-open:rotate-90" />
               <FileTextIcon className="size-4 text-muted-foreground" />
               Factory report
-              <span className="ml-auto font-mono text-2xs font-normal text-muted-foreground">new-factory · report.md</span>
+              <span className="ml-auto font-mono text-2xs font-normal text-muted-foreground">/build · report.md</span>
             </summary>
             <div className="border-t px-5 py-4">
               <MarkdownContent content={run.summary} variant="document" />

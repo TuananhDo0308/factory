@@ -3552,7 +3552,7 @@ async function cmdDaemon(args: string[]): Promise<number> {
         resumeSessionId = saved.sessionId;
       } else {
         const raw = String(cmd.payload.prompt || cmd.payload.message || "").trim();
-        const body = raw.replace(/^\/new-ba\b\s*/i, "");
+        const body = raw.replace(/^\/(?:spec|new-ba|ba)\b\s*/i, "");
         prompt = [`/new-ba ${body}`.trim(), attachmentBlock, SF_QUESTIONS_CONTRACT].filter(Boolean).join("\n\n");
       }
       await runBaTurn({ cmdId: cmd.id, runKey, cwd, projectId: resolvedProjectId, prompt, model, resumeSessionId });

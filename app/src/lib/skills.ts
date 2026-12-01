@@ -12,10 +12,10 @@ export type SessionSkillOption = {
 
 export const BA_SKILL: SessionSkillOption = {
   id: "new-ba",
-  slash: "/new-ba",
-  aliases: ["/new-ba", "/ba"],
+  slash: "/spec",
+  aliases: ["/spec", "/new-ba", "/ba"],
   mode: "ba",
-  label: "BA & Prototype",
+  label: "Spec & Prototype",
   description: "Turn a request into an epic of ready tickets (C1..Cn) and a prototype",
 };
 

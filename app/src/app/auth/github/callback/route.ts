@@ -82,7 +82,10 @@ export async function GET(request: NextRequest) {
 
     const cookieBase = getCookieBase();
     const rawNext = request.cookies.get("sf_oauth_next")?.value || "";
-    const safeNext = rawNext.startsWith("/") && !rawNext.startsWith("//") ? rawNext : "/";
+    const safeNext =
+      rawNext.startsWith("/") && !rawNext.startsWith("//") && rawNext !== "/"
+        ? rawNext
+        : "/sessions";
     const response = NextResponse.redirect(`${publicUrl}${safeNext}`, 302);
     response.cookies.delete({ name: STATE_COOKIE, path: cookieBase.path });
     response.cookies.delete({ name: "sf_oauth_next", path: cookieBase.path });

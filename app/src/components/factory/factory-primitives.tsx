@@ -2,35 +2,28 @@
 
 import * as React from "react";
 import { cn } from "@/lib/utils";
-import {
-  FACTORY_ICON_PATH,
-  FACTORY_ICON_VIEWBOX,
-} from "@/components/factory/brand-paths";
+import { FactoryPixelLogo } from "@/components/landing/FactoryPixelLogo";
 
-/** Exact 4-petal turbine app emblem from uploaded reference #4 */
+/** Nexora 20x20 animated pixel-art 4-blade emblem */
 export function FactoryMark({ className }: { className?: string }) {
   return (
-    <svg
-      viewBox={FACTORY_ICON_VIEWBOX}
-      fill="currentColor"
-      aria-hidden="true"
+    <FactoryPixelLogo
       className={cn("size-5 shrink-0", className)}
-    >
-      <path fillRule="evenodd" d={FACTORY_ICON_PATH} />
-    </svg>
+      variant="header"
+    />
   );
 }
 
-/** Crisp geometric text wordmark (Space Grotesk) paired with the 4-petal turbine mark */
+/** Nexora geometric pixel-editorial wordmark (alphaLyrae) matching the landing page */
 export function FactoryWordmark({ className }: { className?: string }) {
   return (
     <span
       className={cn(
-        "inline-flex shrink-0 items-center font-brand text-[17px] leading-none font-bold tracking-[-0.035em] select-none",
+        "inline-flex shrink-0 items-center font-brand text-[18px] leading-none font-medium tracking-[-0.02em] [font-feature-settings:'calt'_1] select-none",
         className,
       )}
     >
-      Factory
+      Nexora
     </span>
   );
 }

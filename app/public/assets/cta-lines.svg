@@ -1,0 +1,30 @@
+<svg
+  fill="none"
+  height="504"
+  overflow="visible"
+  preserveAspectRatio="none"
+  style="display: block;"
+  viewBox="0 0 430 504"
+  width="430"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <g clip-path="url(#clip0_0_34)" id="Frame 2147261254">
+    <path
+      d="M96.8756 149.25L216.418 -28H-9.91549L-249 326.5H-22.6667L96.8756 149.25ZM96.8756 149.25H323.209L203.667 326.5M96.8756 149.25L-142.209 503.75H84.1244L203.667 326.5M203.667 326.5H430L310.458 503.75L190.916 681H-35.4178L203.667 326.5Z"
+      id="Vector"
+      stroke="#141414"
+      stroke-linejoin="round"
+      style="stroke:#141414;stroke:color(display-p3 0.0800 0.0800 0.0800);stroke-opacity:1;"
+    />
+  </g>
+  <defs>
+    <clipPath id="clip0_0_34">
+      <rect
+        fill="white"
+        height="504"
+        style="fill:white;fill-opacity:1;"
+        width="430"
+      />
+    </clipPath>
+  </defs>
+</svg>

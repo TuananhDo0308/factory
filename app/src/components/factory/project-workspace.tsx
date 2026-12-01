@@ -582,7 +582,7 @@ export function ProjectWorkspace({
           <DialogHeader>
             <DialogTitle>GitHub repository</DialogTitle>
             <DialogDescription>
-              The repository new-ba publishes epics to and new-factory builds them in, as{" "}
+              The repository /spec publishes epics to and /build runs them in, as{" "}
               <code className="font-mono">owner/name</code>.
             </DialogDescription>
           </DialogHeader>
@@ -614,7 +614,7 @@ export function ProjectWorkspace({
             <AlertDialogTitle>Delete &ldquo;{project.name}&rdquo;?</AlertDialogTitle>
             <AlertDialogDescription>
               This removes the project and its tracked sessions, Kanban tickets, prototypes, and
-              Context Lake snapshots from Software Factory. Your local files on disk and GitHub
+              Context Lake snapshots from Nexora. Your local files on disk and GitHub
               repository will not be deleted.
             </AlertDialogDescription>
           </AlertDialogHeader>

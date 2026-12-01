@@ -382,7 +382,7 @@ export function AnalyticsWorkspace({ data }: { data: AnalyticsPayload }) {
                   </EmptyMedia>
                   <EmptyTitle>No run telemetry yet</EmptyTitle>
                   <EmptyDescription>
-                    Start a session or Factory build from Software Factory Web to populate daily
+                    Start a session or Nexora build from Nexora Web to populate daily
                     throughput, spend, and token charts.
                   </EmptyDescription>
                 </EmptyHeader>

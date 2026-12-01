@@ -93,7 +93,7 @@ export function GithubTrackingCard({
           <span className="text-xs text-muted-foreground">
             {tracked
               ? `Following ${status?.githubFullName}: epics, tickets, merges into staging and prototype branches. Last sync ${formatRelativeTime(status?.githubSyncedAt)}.`
-              : "Paste the repository link. The app installs a webhook and follows what new-ba and new-factory publish there."}
+              : "Paste the repository link. The app installs a webhook and follows what /spec and /build publish there."}
           </span>
         </div>
         {tracked && canWrite && (

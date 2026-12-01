@@ -1,0 +1,37 @@
+<svg
+  fill="none"
+  height="16"
+  overflow="visible"
+  preserveAspectRatio="none"
+  style="display: block;"
+  viewBox="0 0 44 16"
+  width="44"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <g id="Dots">
+    <circle
+      cx="8"
+      cy="8"
+      fill="#FC5D62"
+      id="Ellipse 98"
+      r="4"
+      style="fill:#FC5D62;fill:color(display-p3 0.9876 0.3644 0.3852);fill-opacity:1;"
+    />
+    <circle
+      cx="22"
+      cy="8"
+      fill="#EC9E6A"
+      id="Ellipse 99"
+      r="4"
+      style="fill:#EC9E6A;fill:color(display-p3 0.9263 0.6203 0.4163);fill-opacity:1;"
+    />
+    <circle
+      cx="36"
+      cy="8"
+      fill="#39C882"
+      id="Ellipse 100"
+      r="4"
+      style="fill:#39C882;fill:color(display-p3 0.2218 0.7824 0.5115);fill-opacity:1;"
+    />
+  </g>
+</svg>

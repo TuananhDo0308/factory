@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, JetBrains_Mono, Space_Grotesk } from "next/font/google";
 import { Providers } from "@/components/providers";
-import "./globals.css";
+import "../globals.css";
 
 // UI text: Inter. Its optical-size axis keeps 12–13px sidebar text crisp, and the Vietnamese
 // subset means accented letters never fall back to a system font.
@@ -24,12 +24,16 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Factory | Agent-Native Software Control Plane",
+  title: "Nexora | Agent-Native Software Control Plane",
   description:
-    "Control plane for factory v2 on Claude Code: BA sessions, epic runs, live agents, tokens and cost.",
+    "Control plane for Nexora on Claude Code: BA sessions, epic runs, live agents, tokens and cost.",
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function AppRootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
   return (
     <html
       lang="en"
